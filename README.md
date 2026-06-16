@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hey, I'm Keenan 👋
 
-<!--
-**keenanlk/keenanlk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer @ **CoSchedule**, based in Bismarck, ND.
+By day I work on web apps; on the side I build small developer tools.
 
-Here are some ideas to get you started:
+#### 🚢 ShipBoard — a side project
+A free macOS menu-bar app I built independently that puts **AWS, GitHub, GitLab,
+Vercel & Netlify** pipeline status on one board — green when it ships, red the
+moment it doesn't.
+→ **[shipboardapp.com](https://shipboardapp.com)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech I reach for
+`Swift` · `SwiftUI` · `TypeScript` · `Node` · `AWS` · `Prisma`
+
+#### 📫 Elsewhere
+[keenankaufman.com](https://keenankaufman.com) · [LinkedIn](https://www.linkedin.com/in/keenankaufman)
